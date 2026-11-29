@@ -958,7 +958,7 @@ since  |  4.5.1.1
 
 * * *
 
-Documentation is powered by [phpDocumentor ](https://www.phpdoc.org/) and authored on November 22nd, 2026 at 00:26. 
+Documentation is powered by [phpDocumentor ](https://www.phpdoc.org/) and authored on November 29th, 2026 at 00:26. 
   *[Composer]: \Composer
   *[MainWP]: \MainWP
   *[ParagonIE]: \ParagonIE
